@@ -1,0 +1,14 @@
+# BazaarDor: Food Price Prediction using Machine Learning
+
+This project predicts food prices in Bangladesh using machine learning models.
+
+## My Contribution
+I built a Multiple Regression model using Python, pandas, and scikit-learn.
+
+## Results
+- Test MAE: 6.74 Tk
+- Test RMSE: 10.78 Tk
+- Test R²: 0.955
+
+## Author
+Suheli Nasrin
